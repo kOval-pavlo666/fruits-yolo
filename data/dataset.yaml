@@ -1,0 +1,7 @@
+path: /home/thinkpad/Documents/yolo-fine-tuning-fruits/data
+train: train
+val: valid
+test: valid
+
+nc: 11
+names: ['pear', 'apple', 'grape', 'pineapple', 'durian', 'korean melon', 'watermelon', 'tangerine', 'lemon', 'cantaloupe', 'dragon fruit']
